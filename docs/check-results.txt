@@ -1,0 +1,27 @@
+Checking your app
+
+  PASS  This is an Expo project, with AsyncStorage installed
+  PASS  App.js and the files in src are the kit's
+  PASS  The cities and the weather words are there (done for you)
+  PASS  forecastUrl asks Open-Meteo for the city's place (TODO 1)
+  PASS  forecastUrl asks for the four daily values, 16 days, in the city's own time (TODO 1)
+  PASS  parseForecast turns the lists into one object per day, in whole degrees (TODO 2)
+  PASS  parseForecast says clearly when the answer is not in the expected shape (TODO 2)
+  PASS  dayLabel says Today and Tomorrow, then the day written short (TODO 3)
+  PASS  dayLabel counts across the end of a month and a year (TODO 3)
+  PASS  fetchJson gives back the answer read as JSON, and passes a signal to fetch (TODO 4)
+  PASS  fetchJson throws an Error with the status when the server answers with an error (TODO 4)
+  PASS  fetchJson gives up after timeoutMs, with an AbortError (TODO 4)
+  PASS  loadForecast gives back the live forecast, and saves a copy of it (TODO 5)
+  PASS  Offline with a saved copy: the copy, with when it was saved (TODO 5)
+  PASS  Offline with no copy: no days and the problem, never an error (TODO 5)
+  PASS  A server error or an answer in the wrong shape is a server problem, not offline (TODO 5)
+  PASS  App keeps result, loading and refreshing in state (TODO 6)
+  PASS  The forecast loads in a useEffect that runs again when the city changes (TODO 6)
+  PASS  An answer for a city that is no longer chosen is ignored (TODO 6)
+  PASS  Pulling the list down refreshes it: refreshing and onRefresh (TODO 7)
+  PASS  While loading, a spinner and words say what is happening (TODO 8)
+  PASS  A saved copy gets the banner; no data gets a message and Try again (TODO 8)
+  PASS  The app says where its weather data comes from, with a link (done for you)
+
+23 of 23 checks passed.
